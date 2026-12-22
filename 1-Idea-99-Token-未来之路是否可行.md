@@ -1,6 +1,6 @@
 # 1% Idea + 99% Token：未来之路是否可行
 
-![1% Idea + 99% Token：四格漫画](images/wiki-comic-1pct-99pct.jpg)
+![1% Idea + 99% Token：四格漫画](https://github.com/zhangwei15dev/AI-Token-Plan-360/wiki/images/wiki-comic-1pct-99pct.jpg)
 
 > **本页为虚构辩论。** 出场者只有三个称谓：**追问者**、**实干家**、**总结者（心学视角）**。文中观点不指向任何真实人物、机构或产品。
 
